@@ -1,0 +1,7 @@
+.godot/
+*.tmp
+*.keystore
+*.jks
+*.idsig
+
+*.apk.idsig
